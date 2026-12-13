@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the DetEC paper below. For this snapshot, also report the Git commit you used."
+title: "DetEC research software"
+type: software
+authors:
+  - name: "DetEC contributors"
+repository-code: "https://github.com/529539299-web/DetEC"
+preferred-citation:
+  type: article
+  title: "DetEC: A hierarchical set detection framework with atomic-resolution message passing for enzyme annotation"
+  authors:
+    - family-names: Wang
+      given-names: Junjun
+    - family-names: Zeng
+      given-names: An
+    - family-names: Pan
+      given-names: Dan
+  journal: "Expert Systems with Applications"
+  year: 2027
+  volume: 334
+  start: 134654
+  doi: "10.1016/j.eswa.2026.134654"
+  url: "https://doi.org/10.1016/j.eswa.2026.134654"
+  notes: "Part D, article 134654. Available online 7 October 2026."
