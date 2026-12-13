@@ -1,0 +1,7 @@
+torch
+fair-esm
+biopython
+scikit-learn
+pandas
+tqdm
+scipy
