@@ -14,7 +14,7 @@ The article was published online on 7 October 2026 and assigned to the 1 Februar
 
 The paper links to [JunjunWang111/DetEC](https://github.com/JunjunWang111/DetEC). This repository, [529539299-web/DetEC](https://github.com/529539299-web/DetEC), is maintained separately with its own commit history. The original release assets remain in the [paper’s repository](https://github.com/JunjunWang111/DetEC/releases).
 
-[@529539299-web](https://github.com/529539299-web) administers this repository.
+A member of the DetEC project team, [@529539299-web](https://github.com/529539299-web), administers this repository.
 
 [The initial import](https://github.com/529539299-web/DetEC/tree/ff47af8112740871f1e8f346259db8a8660629b5) records the source snapshot. This copy documents file origins and includes a checksum manifest and citation metadata. Please report problems with this copy through [GitHub Issues](https://github.com/529539299-web/DetEC/issues) and include the affected file and commit.
 
@@ -42,12 +42,12 @@ The [SHA-256 manifest](SHA256SUMS) covers the research source files and dependen
 
 ## License
 
-The supplied source archive and the referenced revision did not include a license file. This snapshot adds no new license. For reuse permissions, contact the project rights holders.
+The code and documentation in this repository are available under the [MIT License](LICENSE). The journal article, externally hosted data and model weights are outside the scope of this license.
 
 ## 中文说明
 
 DetEC 研究如何在保留酶功能标签层级关系的同时，描述同一个酶的多种功能。[论文](https://doi.org/10.1016/j.eswa.2026.134654)于 2026 年 10 月 7 日在线发表，编入《Expert Systems with Applications》2027 年第 334 卷 D 辑，文章编号为 134654。
 
-论文链接指向 [JunjunWang111/DetEC](https://github.com/JunjunWang111/DetEC)。本仓库由 [@529539299-web](https://github.com/529539299-web) 管理，单独保留提交历史。使用本版本时，请引用上方论文并记录实际使用的提交哈希。
+论文链接指向 [JunjunWang111/DetEC](https://github.com/JunjunWang111/DetEC)。本仓库由项目组成员 [@529539299-web](https://github.com/529539299-web) 管理，有独立的提交记录。使用本版本时，请引用上方论文并记录实际使用的提交哈希。
 
-本仓库包含 19 个 Python 文件和依赖清单。数据集、模型权重、日志和论文全文未打包。整理时检查了语法、项目内模块路径和文件校验值，未重新训练模型或复现实验。本版本未新增许可。
+本仓库包含 19 个 Python 文件和依赖清单。数据集、模型权重、日志和论文全文未打包。整理时检查了语法、项目内模块路径和文件校验值，未重新训练模型或复现实验。本仓库代码和说明文档采用 [MIT 许可证](LICENSE)，该许可不涵盖期刊论文、外部数据或模型权重。
